@@ -1,0 +1,7 @@
+# Videoların olduğu klasörleri görmezden gel
+input/
+data_output/
+
+# Python gereksiz dosyaları
+__pycache__/
+*.pyc
